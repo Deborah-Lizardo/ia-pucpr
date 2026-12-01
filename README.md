@@ -18,4 +18,4 @@ Trabalhos (TDEs) da disciplina **Inteligência Artificial (PCO118A)**, Ciência 
 Cada pasta tem um `FEEDBACK.md` com os comentários do professor.
 
 ## Créditos
-Os notebooks partem do material-base fornecido pelo Prof. Carlos Costa Cedro (infraestrutura de experimento, verificações e textos de orientação). O trabalho da equipe está na modelagem do problema, nos experimentos e nos relatórios.
+Os notebooks partem do material-base fornecido pelo Prof. Carlos Costa Cedro (infraestrutura de experimento, verificações e textos de orientação).
